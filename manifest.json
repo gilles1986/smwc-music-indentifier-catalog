@@ -1,9 +1,9 @@
 {
-  "catalog_version": "2026-12-08",
-  "entries": 9956,
+  "catalog_version": "2026-12-09",
+  "entries": 9957,
   "mirrors": [],
   "schema_version": 3,
-  "sha256": "5391b95ef34cfb91a5d574b0ec9289b8c06b6c74b853e1ec021e27790fe8b155",
-  "size_bytes": 1472815,
-  "url": "https://github.com/gilles1986/smwc-music-indentifier-catalog/releases/download/music-3-20261208/music-3-20261208.json.gz"
+  "sha256": "b83418580ed7a9a0d1742bee1cbc8540af6d4ed3a009f569da9fe9c537afb89b",
+  "size_bytes": 1472892,
+  "url": "https://github.com/gilles1986/smwc-music-indentifier-catalog/releases/download/music-3-20261209/music-3-20261209.json.gz"
 }
